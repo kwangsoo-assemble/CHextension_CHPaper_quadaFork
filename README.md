@@ -15,6 +15,7 @@
 | CommandHelper | 3.3.5-SNAPSHOT (build 649 or later — `AbstractGenericEvent` API) |
 | Server | Paper-based 1.20.4+ (in use: Purpur 1.21.8) |
 | Java | build with 21 (source `release 16`) |
+| Minecraft 26.4 | a separate branch, [`26.4`](https://github.com/kwangsoo-assemble/CHextension_CHPaper_quadaFork/tree/26.4) (see "26.4 branch" below) |
 
 ## Changes from upstream
 
@@ -46,6 +47,16 @@ They now use CommandHelper 3.3.5's newer `AbstractGenericEvent<…>` API — beh
 ### 4. `paper-api` is `provided`
 
 The Paper API is not bundled into the built jar.
+
+## 26.4 branch
+
+There is a separate branch, [`26.4`](https://github.com/kwangsoo-assemble/CHextension_CHPaper_quadaFork/tree/26.4), for Paper **26.4**.
+`main` is unchanged, and this README is kept identical on both branches.
+
+- Functions and events are the same as on `main`. It is built against [CommandHelper quadaFork](https://github.com/kwangsoo-assemble/MCplugin_CommandHelper_quadaFork) `3.3.5.1` (Java 25 · `paper-api 26.4.build.58-alpha`).
+- `minimessage()` uses the fork's text rules: MiniMessage tags, and `§` codes also work.
+- Version `0.4.4.3+26.4` · release `v0.4.4.3+26.4` — not marked as "Latest".
+- Building: install the fork's full jar as `com.sk89q:commandhelper:3.3.5.1:full`, then `./mvnw package` with a Java 25 JDK.
 
 ## Build
 
@@ -92,6 +103,7 @@ The upstream function and event documentation is kept as-is in [`README.upstream
 | CommandHelper | 3.3.5-SNAPSHOT (빌드 649 이후 — `AbstractGenericEvent` API) |
 | 서버 | Paper 계열 1.20.4+ (실사용: Purpur 1.21.8) |
 | Java | 빌드 21 (소스 `release 16`) |
+| Minecraft 26.4 | 가지 [`26.4`](https://github.com/kwangsoo-assemble/CHextension_CHPaper_quadaFork/tree/26.4) 가 따로 있다 (아래 «26.4 가지») |
 
 ## 원본 대비 변경 사항
 
@@ -123,6 +135,16 @@ CommandHelper 3.3.5 의 새 API `AbstractGenericEvent<…>` 로 바꿨다 — �
 ### 4. `paper-api` 를 `provided` 로
 
 빌드 jar 에 Paper API 가 섞이지 않는다.
+
+## 26.4 가지
+
+Paper **26.4** 용 가지 [`26.4`](https://github.com/kwangsoo-assemble/CHextension_CHPaper_quadaFork/tree/26.4) 가 따로 있다.
+`main` 은 그대로이고, 이 README 는 두 가지에서 같다.
+
+- 함수 · 이벤트는 `main` 과 같다. [CommandHelper quadaFork](https://github.com/kwangsoo-assemble/MCplugin_CommandHelper_quadaFork) `3.3.5.1` 에 맞춰 빌드한다(Java 25 · `paper-api 26.4.build.58-alpha`).
+- `minimessage()` 는 포크의 텍스트 규칙을 따른다 — MiniMessage 태그 · `§` 색코드도 된다.
+- 판 `0.4.4.3+26.4` · 릴리스 `v0.4.4.3+26.4` — «Latest» 로 표시하지 않는다.
+- 빌드: 포크 full jar 를 `com.sk89q:commandhelper:3.3.5.1:full` 로 로컬 설치한 뒤 Java 25 JDK 로 `./mvnw package`.
 
 ## 빌드
 
