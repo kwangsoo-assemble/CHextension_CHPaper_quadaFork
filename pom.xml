@@ -3,7 +3,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>me.pseudoknight</groupId>
     <artifactId>chpaper</artifactId>
-    <version>0.4.4.2</version>
+    <version>0.4.4.3+26.4</version>
     <name>CHPaper</name>
     <description>Gives access to methods available in PaperSpigot but not Bukkit or Spigot</description>
     
@@ -19,7 +19,7 @@
                 <version>3.10.1</version>
                 <configuration>
                     <showDeprecation>true</showDeprecation>
-                    <release>16</release>
+                    <release>25</release>
                     <compilerArgument>-XDignore.symbol.file</compilerArgument>
                 </configuration>
             </plugin>
@@ -90,13 +90,13 @@
         <dependency>
             <groupId>io.papermc.paper</groupId>
             <artifactId>paper-api</artifactId>
-            <version>1.20.4-R0.1-SNAPSHOT</version>
+            <version>26.4.build.58-alpha</version>
             <scope>provided</scope>
         </dependency>
         <dependency>
             <groupId>com.sk89q</groupId>
             <artifactId>commandhelper</artifactId>
-            <version>3.3.5-SNAPSHOT</version>
+            <version>3.3.5.1</version>
             <classifier>full</classifier>
         </dependency>
     </dependencies>

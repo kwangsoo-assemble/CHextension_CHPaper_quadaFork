@@ -1,5 +1,6 @@
 package me.pseudoknight.chpaper;
 
+import com.laytonsmith.abstraction.bukkit.BukkitText;
 import com.destroystokyo.paper.entity.Pathfinder;
 import com.laytonsmith.PureUtilities.Version;
 import com.laytonsmith.abstraction.MCCommandSender;
@@ -28,7 +29,6 @@ import com.laytonsmith.core.exceptions.ConfigRuntimeException;
 import com.laytonsmith.core.functions.AbstractFunction;
 import com.laytonsmith.core.natives.interfaces.Mixed;
 import net.kyori.adventure.text.Component;
-import net.kyori.adventure.text.minimessage.MiniMessage;
 import org.bukkit.Location;
 import org.bukkit.World;
 import org.bukkit.block.CommandBlock;
@@ -562,7 +562,8 @@ public class Functions {
 
 		public Mixed exec(Target t, Environment environment, Mixed... args) throws ConfigRuntimeException {
 			try {
-				Component msg = MiniMessage.miniMessage().deserialize(args[args.length - 1].val());
+				// CH 포크와 같은 텍스트 규칙(MiniMessage · § 색코드 둘 다) — 변환은 CH 의 BukkitText 한 곳에서만
+				Component msg = BukkitText.in(args[args.length - 1].val());
 				if(args.length == 2) {
 					if(args[0] instanceof CArray) {
 						for(Mixed p : ((CArray) args[0]).asList()) {
