@@ -3,7 +3,7 @@
     <modelVersion>4.0.0</modelVersion>
     <groupId>me.pseudoknight</groupId>
     <artifactId>chpaper</artifactId>
-    <version>0.4.4.3+26.4</version>
+    <version>0.4.4.4+26.4</version>
     <name>CHPaper</name>
     <description>Gives access to methods available in PaperSpigot but not Bukkit or Spigot</description>
     
@@ -96,7 +96,7 @@
         <dependency>
             <groupId>com.sk89q</groupId>
             <artifactId>commandhelper</artifactId>
-            <version>3.3.5.1</version>
+            <version>3.3.5.3</version>
             <classifier>full</classifier>
         </dependency>
     </dependencies>
