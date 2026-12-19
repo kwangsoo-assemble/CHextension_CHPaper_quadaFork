@@ -2,7 +2,7 @@
 
 원본 [PseudoKnight/CHPaper](https://github.com/PseudoKnight/CHPaper)(MIT) 의 포크다. Paper 서버 API 를 MethodScript 함수 · 이벤트로 연다.
 GitHub `kwangsoo-assemble/CHextension_CHPaper_quadaFork`(공개 · MIT) — 이 작업본을 그대로 올린다
-(하네스 `projects/mc_repositories/tools/repos.py publish chpaper` 로만 · README 한글 원본은 하네스 `readme_ko/CHextension_CHPaper_quadaFork.md`).
+(하네스 `projects/mc_repositories/tools/repos.py publish chpaper` 로만 · README 는 영어 겉장 · 자세한 것은 위키 — 원본은 하네스 `projects/mc_repositories/wiki/<레포 이름>/` → `repos.py wiki chpaper`).
 원격 `upstream` 이 원본 저장소다 — 원본 이력 위에 우리 커밋이 올라가 있다.
 
 ## 원본 대비 바뀐 것
